@@ -1,5 +1,5 @@
 <?php
-    require_once "controllers/Landing.php";
-    $controller = new landing;
+    require_once "controllers/Roles.php";
+    $controller = new Roles;
     $controller->main();
 ?>
